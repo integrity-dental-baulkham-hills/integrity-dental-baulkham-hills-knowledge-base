@@ -7,14 +7,34 @@
     "light": "#3B9CD9",
     "dark": "#0B6BB3"
   },
+  "favicon": "/favicon.svg",
   "navigation": {
     "groups": [
       {
-        "group": "Home",
+        "group": "Oral Surgery & Root Canals",
         "pages": [
-          "index"
+          "oral-health-education-for-root-canal-patients"
+        ]
+      },
+      {
+        "group": "More Topics",
+        "pages": [
+          "apicoectomy",
+          "electronic-apex-locator",
+          "lateral-condensation-technique",
+          "post-and-core-buildup",
+          "external-root-resorption"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       }
     ]
+  },
+  "footer": {
+    "socials": {}
   }
 }
