@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://integrity-dental-baulkham-hills.github.io/integrity-dental-baulkham-hills-knowledge-base/sitemap.xml
