@@ -13,6 +13,8 @@
       {
         "group": "Oral Surgery & Root Canals",
         "pages": [
+          "endodontic-file-fracture",
+          "post-operative-care-for-root-canal",
           "oral-health-education-for-root-canal-patients"
         ]
       },
@@ -20,10 +22,14 @@
         "group": "More Topics",
         "pages": [
           "apicoectomy",
+          "dental-operating-microscope",
           "electronic-apex-locator",
+          "gutta-percha",
           "lateral-condensation-technique",
           "post-and-core-buildup",
+          "internal-root-resorption",
           "external-root-resorption",
+          "apical-surgery",
           "integrity-dental-baulkham-hills-reviews"
         ]
       },
