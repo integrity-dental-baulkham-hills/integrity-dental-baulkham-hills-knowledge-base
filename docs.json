@@ -11,8 +11,15 @@
   "navigation": {
     "groups": [
       {
+        "group": "Restorative Dentistry",
+        "pages": [
+          "root-end-filling"
+        ]
+      },
+      {
         "group": "Oral Surgery & Root Canals",
         "pages": [
+          "intraoral-scanner-for-root-canal",
           "endodontic-file-fracture",
           "post-operative-care-for-root-canal",
           "oral-health-education-for-root-canal-patients"
@@ -22,6 +29,7 @@
         "group": "More Topics",
         "pages": [
           "apicoectomy",
+          "pulpotomy",
           "dental-operating-microscope",
           "electronic-apex-locator",
           "gutta-percha",
