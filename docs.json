@@ -13,7 +13,8 @@
       {
         "group": "Restorative Dentistry",
         "pages": [
-          "root-end-filling"
+          "root-end-filling",
+          "bioceramic-sealer"
         ]
       },
       {
@@ -22,7 +23,8 @@
           "intraoral-scanner-for-root-canal",
           "endodontic-file-fracture",
           "post-operative-care-for-root-canal",
-          "oral-health-education-for-root-canal-patients"
+          "oral-health-education-for-root-canal-patients",
+          "infection-control-in-endodontics"
         ]
       },
       {
@@ -38,6 +40,7 @@
           "vertical-condensation-technique",
           "lateral-condensation-technique",
           "post-and-core-buildup",
+          "necrotic-pulp",
           "irreversible-pulpitis",
           "internal-root-resorption",
           "external-root-resorption",
