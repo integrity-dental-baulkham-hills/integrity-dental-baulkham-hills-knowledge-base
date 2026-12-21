@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Integrity Dental Baulkham Hills Knowledge Base"
+type: dataset
+authors:
+  - name: "Integrity Dental Baulkham Hills"
+url: "https://github.com/integrity-dental-baulkham-hills/integrity-dental-baulkham-hills-knowledge-base"
+repository-code: "https://github.com/integrity-dental-baulkham-hills/integrity-dental-baulkham-hills-knowledge-base"
+date-released: 2026-12-02
+version: "1.0.0"
+keywords:
+  - "root canal treatment"
+  - "dental fillings"
+  - "all on x"
+  - "3d sleep appliances"
+  - "teeth whitening"
+  - "tongue tie and lip tie release"
+  - "porcelain veneers"
+  - "invisalign provider"
+  - "implants"
+  - "orthodontics"

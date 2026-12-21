@@ -26,20 +26,24 @@
           "endodontic-file-fracture",
           "post-operative-care-for-root-canal",
           "oral-health-education-for-root-canal-patients",
-          "infection-control-in-endodontics"
+          "infection-control-in-endodontics",
+          "australian-dental-association-root-canal-guidelines"
         ]
       },
       {
         "group": "More Topics",
         "pages": [
           "apicoectomy",
+          "mta-root-repair-material",
           "pulpotomy",
           "indirect-pulp-capping",
           "pulp-chamber-access",
           "rubber-dam-isolation",
           "dental-operating-microscope",
+          "nickel-titanium-rotary-files",
           "electronic-apex-locator",
           "sodium-hypochlorite-irrigation",
+          "calcium-hydroxide",
           "paper-points",
           "gutta-percha",
           "guttapercha",
@@ -50,6 +54,7 @@
           "percussion-test",
           "necrotic-pulp",
           "irreversible-pulpitis",
+          "cracked-tooth-syndrome",
           "internal-root-resorption",
           "external-root-resorption",
           "root-perforation",
