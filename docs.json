@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Integrity Dental Baulkham Hills Knowledge Base",
+  "name": "Baulkham Hills Dental Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -14,7 +14,9 @@
         "group": "Restorative Dentistry",
         "pages": [
           "root-end-filling",
-          "bioceramic-sealer"
+          "bioceramic-sealer",
+          "indirect-filling",
+          "tooth-sensitivity-after-filling"
         ]
       },
       {
@@ -59,6 +61,7 @@
           "external-root-resorption",
           "root-perforation",
           "apical-surgery",
+          "amalgam-replacement",
           "integrity-dental-baulkham-hills-reviews"
         ]
       },
